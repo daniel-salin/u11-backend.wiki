@@ -1,0 +1,6 @@
+Welcome to the u11-backend wiki!
+
+Log entry: 25/05/2020
+Decided to go with OpenCv and attempt facial/human recognition on the the camera script. This saves me from having to deal with redundant images that are just a waste of space. This will require a fair bit of work to get up and running on the raspi. 
+
+In addition I've managed to handle sockets via the ngrok and app on a local environment (where ngrok is hosting it online). Putting the video streaming on the back-burner before I've figured this out. 
